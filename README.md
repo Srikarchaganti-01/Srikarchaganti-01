@@ -49,6 +49,7 @@ A Formula 1 dashboard featuring championship standings, race schedules, session 
 A menu-driven command-line application built with Python and NumPy, designed to explore numerical computing through practical implementations.
 
 Features include array manipulation, matrix calculations, statistical operations, boolean filtering, random data generation, and array transformations.
+
  `Python` `Numpy`
 
  [Repository](https://github.com/Srikarchaganti-01/NumPy_lab) 
