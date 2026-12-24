@@ -1,10 +1,12 @@
 # Srikar Chaganti
 
-**Software Developer | Full Stack Development | IoT & Embedded Systems**
+**Software Developer | Full Stack Development | IoT & Embedded Systems | Exploring AI/ML**
 
 B.Tech in Electronics and Communication Engineering at **NIT Agartala (2024–2028)**.
 
 I build software that sits close to hardware — from full-stack web applications and interactive dashboards to ESP32-based embedded systems. I enjoy taking ideas from concept to implementation, focusing on functionality, clean interfaces, and practical problem-solving.
+
+Currently expanding my skills into Artificial Intelligence and Machine Learning, exploring Python-based data processing, numerical computing, and intelligent applications.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-E0451F?style=flat-square&logo=vercel&logoColor=white)](https://srikar-portfolio-opal.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/srikar-chaganti-57ba17319)
@@ -15,8 +17,6 @@ I build software that sits close to hardware — from full-stack web application
 ## About This Portfolio
 
 This portfolio is a collection of my work, technical experience, and ongoing journey as a developer.
-
-Designed with a minimal editorial aesthetic, it focuses on presenting projects and experiences through clean typography, monochromatic visuals, subtle interactions, and a warm vermilion accent.
 
 ### Explore
 
@@ -34,7 +34,7 @@ A full-stack task management application designed for organizational workflows, 
 
 `React` `Node.js` `Express.js` `MongoDB` `JWT`
 
-[Repository](https://github.com/Srikarchaganti-01/NexTask)
+[Repository](https://github.com/Srikarchaganti-01/NexTask) · [Live Demo](https://nex-task-liard.vercel.app/)
 
 ### TelemetriX — F1 Analytics Platform
 
@@ -42,13 +42,16 @@ A Formula 1 dashboard featuring championship standings, race schedules, session 
 
 `React` `Tailwind CSS` `Chart.js` `Appwrite`
 
-[Repository](https://github.com/Srikarchaganti-01/Telemetrix)
+[Repository](https://github.com/Srikarchaganti-01/Telemetrix) · [Live Demo](https://telemetrix-a6up.vercel.app/)
 
-### After Credits — Media Tracking Platform
+### NumPy Lab — Numerical Computing Toolkit
 
-A movie and television tracking application featuring user profiles, watchlists, ratings, reviews, and personalized media collections.
+A menu-driven command-line application built with Python and NumPy, designed to explore numerical computing through practical implementations.
 
-`JavaScript` `Node.js` `Express.js` `MongoDB`
+Features include array manipulation, matrix calculations, statistical operations, boolean filtering, random data generation, and array transformations.
+ `Python` `Numpy`
+
+ [Repository](https://github.com/Srikarchaganti-01/NumPy_lab) 
 
 ### LynK — Messages in Motion
 
@@ -66,7 +69,8 @@ A browser-based Morse code communication system connecting a React application w
 |---|---|
 | Languages | C++, C, JavaScript, Python |
 | Frontend | React.js, HTML5, CSS3, Tailwind CSS |
-| Backend | Node.js, Express.js, REST APIs |
+| Backend | Node.js, Express.js, REST APIs, FastAPI |
+| Data & AI/ML | NumPy, Pandas, Python, Matplotlib, Seaborn |
 | Database | MongoDB, Appwrite |
 | IoT & Embedded | ESP32, ESP8266, Arduino |
 | Tools | Git, GitHub, Postman, VS Code |
